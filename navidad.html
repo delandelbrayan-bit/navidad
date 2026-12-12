@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Feliz Navidad, mi amor</title>
+<meta name="claude:search" content="Página navideña romántica en español: una carta de Navidad para la pareja con nieve cayendo, cuenta regresiva a Nochebuena, razones para querer a alguien, línea de recuerdos y un regalo sorpresa que se abre con un botón. Diseño elegante en rojo, dorado y verde.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf5ee;--bg2:#f3e6d8;--fg:#2b1d1d;--mut:#7a6258;--red:#b3202a;--gold:#b8892e;--green:#1f5a3d;--card:#ffffff;--line:#e6d3bd;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10161d;--bg2:#17212b;--fg:#f6ece0;--mut:#b9a999;--red:#e5484d;--gold:#e0b45a;--green:#4fa77a;--card:#1b2631;--line:#2c3a48}}
+:root[data-theme="dark"]{--bg:#10161d;--bg2:#17212b;--fg:#f6ece0;--mut:#b9a999;--red:#e5484d;--gold:#e0b45a;--green:#4fa77a;--card:#1b2631;--line:#2c3a48}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Montserrat',system-ui,sans-serif;font-weight:300;line-height:1.7}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.2;margin:0}
+canvas#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+section{padding:88px 24px;max-width:960px;margin:0 auto;text-align:center}
+.eyebrow{letter-spacing:.3em;text-transform:uppercase;font-size:.75rem;color:var(--gold);font-weight:600}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;max-width:none;background:radial-gradient(ellipse at 50% 20%,var(--bg2),var(--bg) 70%)}
+.hero h1{font-size:clamp(2.6rem,9vw,5.5rem);margin:18px 0}
+.hero h1 em{color:var(--red);font-style:italic;font-weight:500}
+.hero p{max-width:520px;color:var(--mut);font-size:1.1rem}
+.orn{width:64px;height:2px;background:var(--gold);margin:22px auto}
+.btn{display:inline-block;margin-top:28px;padding:14px 34px;border-radius:999px;border:0;background:var(--red);color:#fff;font:600 .85rem 'Montserrat',sans-serif;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.count{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.count div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;min-width:84px}
+.count b{display:block;font:700 2rem 'Playfair Display',serif;color:var(--red)}
+.count span{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+h2{font-size:clamp(1.8rem,5vw,2.8rem);margin:10px 0 36px}
+.letter{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:40px 32px;text-align:left;font-family:'Playfair Display',Georgia,serif;font-size:1.15rem;font-weight:500;box-shadow:0 12px 40px rgba(0,0,0,.08)}
+.letter p{margin:0 0 1em}.sign{text-align:right;color:var(--red);font-style:italic;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;text-align:left;border-top:3px solid var(--green)}
+.card i{font:700 1.6rem 'Playfair Display',serif;color:var(--gold);font-style:normal}
+.card p{margin:8px 0 0;color:var(--mut)}
+.band{background:var(--bg2);max-width:none}
+.tl{max-width:640px;margin:0 auto;text-align:left;border-left:2px solid var(--gold);padding-left:28px}
+.tl div{position:relative;margin-bottom:34px}
+.tl div::before{content:"";position:absolute;left:-37px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--red);border:3px solid var(--bg2)}
+.tl small{color:var(--gold);font-weight:600;letter-spacing:.15em;text-transform:uppercase}
+.tl h3{font-size:1.3rem;margin:4px 0}.tl p{margin:0;color:var(--mut)}
+.gift{background:var(--card);border:2px dashed var(--gold);border-radius:22px;padding:44px 24px}
+.box{font-size:4.5rem;line-height:1}
+#reveal{display:none;margin-top:22px}
+#reveal h3{font-size:1.8rem;color:var(--red);margin-bottom:10px}
+footer{padding:40px 24px 60px;text-align:center;color:var(--mut);font-size:.85rem}
+.fade{opacity:0;transform:translateY(24px);transition:all .8s ease}.fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="snow"></canvas>
+
+<section class="hero">
+  <div class="eyebrow">Navidad 2026</div>
+  <h1>Feliz Navidad,<br><em id="nombre">mi amor</em></h1>
+  <div class="orn"></div>
+  <p>Hice este pequeño rincón del mundo solo para ti, porque eres lo mejor de este año.</p>
+  <div class="count" id="count"></div>
+  <a class="btn" href="#carta">Empezar</a>
+</section>
+
+<section id="carta" class="fade">
+  <div class="eyebrow">Una carta</div>
+  <h2>Para ti</h2>
+  <div class="letter">
+    <p>Este año me regalaste miles de pequeños momentos que no cambiaría por nada: tu risa, tu paciencia, tu forma de hacer que todo se sienta más ligero.</p>
+    <p>No hay un regalo que alcance para agradecerte todo lo que eres para mí, así que construí esto con mis propias manos, esperando que te saque una sonrisa.</p>
+    <p>Gracias por estar. Gracias por ser tú. Quiero muchas más Navidades a tu lado.</p>
+    <p class="sign">Con todo mi amor</p>
+  </div>
+</section>
+
+<section class="fade">
+  <div class="eyebrow">Mis motivos</div>
+  <h2>Razones por las que te quiero</h2>
+  <div class="grid">
+    <div class="card"><i>01</i><h3>Tu sonrisa</h3><p>Ilumina cualquier día, incluso los grises.</p></div>
+    <div class="card"><i>02</i><h3>Tu forma de cuidar</h3><p>Siempre estás pendiente de los demás, y de mí.</p></div>
+    <div class="card"><i>03</i><h3>Tu risa</h3><p>Es mi sonido favorito en todo el mundo.</p></div>
+    <div class="card"><i>04</i><h3>Tu fuerza</h3><p>Me inspiras a ser mejor cada día.</p></div>
+    <div class="card"><i>05</i><h3>Nuestros planes</h3><p>Cualquier plan contigo se vuelve el mejor.</p></div>
+    <div class="card"><i>06</i><h3>Simplemente tú</h3><p>Eres exactamente quien quiero a mi lado.</p></div>
+  </div>
+</section>
+
+<section class="band fade">
+  <div class="eyebrow">Nuestra historia</div>
+  <h2>Momentos que guardo</h2>
+  <div class="tl">
+    <div><small>El comienzo</small><h3>El día que nos conocimos</h3><p>Ahí empezó la mejor historia que he vivido.</p></div>
+    <div><small>Nuestra primera vez</small><h3>Nuestra primera cita</h3><p>Nervios, risas y la certeza de que quería más.</p></div>
+    <div><small>Este año</small><h3>Todo lo que construimos</h3><p>Viajes, aventuras y cada día ordinario que contigo es especial.</p></div>
+    <div><small>Lo que viene</small><h3>Mucho más por vivir</h3><p>Y lo mejor es que apenas estamos empezando.</p></div>
+  </div>
+</section>
+
+<section class="fade">
+  <div class="eyebrow">Una sorpresa</div>
+  <h2>Tu regalo</h2>
+  <div class="gift">
+    <div class="box" id="box">🎁</div>
+    <button class="btn" id="open">Abrir regalo</button>
+    <div id="reveal">
+      <h3>Un vale por una noche perfecta</h3>
+      <p>Tú eliges el lugar, la comida y la película. Yo pongo todo lo demás, incluido el abrazo.</p>
+    </div>
+  </div>
+</section>
+
+<footer>Hecho con mucho cariño, para ti · Navidad 2026 ❤</footer>
+
+<script>
+(function(){
+  // Cuenta regresiva a Nochebuena
+  var el=document.getElementById('count');
+  function tick(){
+    var now=new Date(),y=now.getFullYear(),t=new Date(y,11,24,20,0,0);
+    if(now>t)t=new Date(y+1,11,24,20,0,0);
+    var d=t-now;
+    if(now.getMonth()===11&&now.getDate()>=24&&now.getDate()<=25){el.innerHTML='<div><b>¡Feliz Navidad!</b></div>';return}
+    var v=[[Math.floor(d/864e5),'días'],[Math.floor(d/36e5)%24,'horas'],[Math.floor(d/6e4)%60,'min'],[Math.floor(d/1e3)%60,'seg']];
+    el.innerHTML=v.map(function(x){return '<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('');
+  }
+  tick();setInterval(tick,1000);
+
+  // Revelar regalo
+  document.getElementById('open').addEventListener('click',function(){
+    document.getElementById('box').textContent='🎄';
+    document.getElementById('reveal').style.display='block';
+    this.style.display='none';
+    burst();
+  });
+
+  // Aparición suave
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.12});
+  document.querySelectorAll('.fade').forEach(function(n){io.observe(n)});
+
+  // Nieve
+  var c=document.getElementById('snow'),x=c.getContext('2d'),W,H,P=[];
+  var calm=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function size(){W=c.width=innerWidth;H=c.height=innerHeight}
+  size();addEventListener('resize',size);
+  for(var i=0;i<(calm?0:90);i++)P.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.6+.8,s:Math.random()*.9+.4,d:Math.random()*Math.PI*2});
+  function burstP(){for(var i=0;i<60;i++)P.push({x:innerWidth/2,y:innerHeight/2,r:Math.random()*3+1,s:Math.random()*2+1,d:Math.random()*Math.PI*2,tmp:1})}
+  window.burst=burstP;
+  function draw(){
+    x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.85)';
+    P.forEach(function(p,i){
+      p.y+=p.s;p.d+=.01;p.x+=Math.sin(p.d)*.6;
+      if(p.y>H){if(p.tmp){P.splice(i,1);return}p.y=-5;p.x=Math.random()*W}
+      x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill();
+    });
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+</script>
+</body>
+</html>
